@@ -1,0 +1,11 @@
+[
+  {"id":1, "name":"Logic Pro",    "version":"11.1",   "category":"daw",       "license":"paid",  "emoji":"🎧", "desc":"Apple's professional DAW — deep plugin library, intuitive workflow.",        "url":"https://www.apple.com/logic-pro/"},
+  {"id":2, "name":"Reaper",       "version":"7.26",   "category":"daw",       "license":"trial", "emoji":"🎚", "desc":"Lightweight, fully customizable DAW. Fair pricing, powerful scripting.",     "url":"https://www.reaper.fm/download.php"},
+  {"id":3, "name":"Audacity",     "version":"3.7.3",  "category":"utility",   "license":"free",  "emoji":"🎙", "desc":"Open source audio editor. Record, edit, export. Runs on anything.",           "url":"https://www.audacityteam.org/download/"},
+  {"id":4, "name":"Vital",        "version":"1.5.5",  "category":"synth",     "license":"free",  "emoji":"🌊", "desc":"Spectral warping wavetable synth. Free tier is exceptional.",                "url":"https://vital.audio/"},
+  {"id":5, "name":"Ozone 11",     "version":"11.4",   "category":"mastering", "license":"paid",  "emoji":"💿", "desc":"iZotope AI mastering suite. Industry standard for finishing mixes.",         "url":"https://www.izotope.com/en/products/ozone.html"},
+  {"id":6, "name":"Surge XT",     "version":"1.3.4",  "category":"synth",     "license":"free",  "emoji":"⚡", "desc":"Open source hybrid synthesizer. Enormous modulation matrix.",               "url":"https://surge-synthesizer.github.io/"},
+  {"id":7, "name":"BlackHole",    "version":"0.6.0",  "category":"utility",   "license":"free",  "emoji":"🕳", "desc":"Virtual audio routing driver. Zero latency inter-app audio.",               "url":"https://existential.audio/blackhole/"},
+  {"id":8, "name":"TDR Nova",     "version":"2.1.5",  "category":"plugin",    "license":"free",  "emoji":"📊", "desc":"Dynamic EQ — parametric + per-band compression. Free version is pro-grade.", "url":"https://www.tokyodawn.net/tdr-nova/"},
+  {"id":9, "name":"Ableton Live", "version":"12.0.5", "category":"daw",       "license":"trial", "emoji":"🔴", "desc":"Industry DAW for live performance, electronic production and DJing.",        "url":"https://www.ableton.com/en/trial/"}
+]
